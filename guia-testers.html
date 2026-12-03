@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía fácil para testers · Honey Cut</title>
+<meta name="description" content="Paso a paso con dibujos para registrarte, descargar Honey Cut y activar tu código de tester.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F5A623">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="preload" href="fonts/fredoka-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<style>
+.gHero{background:var(--honey);color:var(--deep);padding:clamp(30px,5vw,56px) 0}
+.gHero h1{font-size:clamp(34px,6vw,56px);margin-bottom:.25em}
+.gHero p{font-weight:700;font-size:clamp(17px,2.2vw,20px);max-width:44ch;margin:0}
+.need{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.need span{background:#FFF3D1;border:2.5px solid var(--deep);border-radius:14px;padding:8px 14px;font-weight:800}
+.part{font:700 clamp(22px,3.4vw,30px)/1.15 "Fredoka",sans-serif;margin:46px 0 6px;color:var(--deep)}
+.partSub{color:var(--mut);font-weight:700;margin:0 0 8px}
+.step{display:grid;grid-template-columns:1fr minmax(220px,300px);gap:clamp(18px,4vw,44px);align-items:center;background:var(--paper);border:2.5px solid var(--line);border-radius:26px;padding:clamp(18px,3vw,28px);margin-top:22px}
+.step .n{display:grid;place-items:center;width:62px;height:70px;background:var(--honey);color:var(--deep);font:700 30px "Fredoka",sans-serif;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);margin-bottom:12px}
+.step h2{font-size:clamp(24px,3.6vw,32px);margin:0 0 .3em}
+.step p{font-size:clamp(18px,2.3vw,21px);font-weight:600;margin:0 0 .5em;line-height:1.45}
+.step p.tip{font-size:16px;background:#FFF3D1;color:#6B4A12;border-radius:14px;padding:10px 14px;margin-top:10px}
+.step b.btnTxt{display:inline-block;background:var(--deep);color:#FFE7A8;border-radius:10px;padding:0 9px;font-weight:800}
+.phone{position:relative;width:100%;max-width:300px;justify-self:center;aspect-ratio:360/740;border:9px solid #1d1712;border-radius:34px;overflow:hidden;background:#fff;box-shadow:0 8px 0 #1d1712}
+.phone img{width:100%;height:100%;object-fit:cover;display:block}
+.ring{position:absolute;border:4px solid #E5322D;border-radius:14px;box-shadow:0 0 0 4px rgba(229,50,45,.25)}
+@media (prefers-reduced-motion:no-preference){.ring{animation:pulse 1.3s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(229,50,45,.12)}}.hand{animation:tap 1.3s ease-in-out infinite}@keyframes tap{50%{transform:translate(-4px,-6px) rotate(-8deg)}}}
+.hand{position:absolute;font-size:44px;line-height:1;filter:drop-shadow(0 2px 0 rgba(0,0,0,.35));pointer-events:none}
+/* pantallas dibujadas (Google) */
+.mock{position:absolute;inset:0;display:flex;flex-direction:column;font-family:Roboto,Arial,sans-serif;color:#202124;background:#fff}
+.mock .bar{height:44px;display:flex;align-items:center;gap:10px;padding:0 14px;border-bottom:1px solid #e3e3e3;font-size:15px;color:#5f6368}
+.mock .body{padding:22px 18px;display:flex;flex-direction:column;gap:12px;flex:1}
+.mock .ttl{font-size:21px;font-weight:500}
+.mock .txt{font-size:14px;color:#5f6368;line-height:1.4}
+.mock .gbtn{align-self:flex-start;background:#1a73e8;color:#fff;border-radius:20px;padding:10px 20px;font-size:15px;font-weight:500}
+.mock .gbtn.green{background:#01875f;align-self:stretch;text-align:center;border-radius:22px}
+.mock .appRow{display:flex;gap:12px;align-items:center}
+.mock .appRow img{width:56px;height:56px;border-radius:14px}
+.mock .av{margin-left:auto;width:30px;height:30px;border-radius:50%;background:#8e44ad;color:#fff;display:grid;place-items:center;font-weight:700}
+.mock .err{align-items:center;text-align:center;justify-content:center}
+.mock .sat{font-size:64px}
+.mock .note{position:absolute;left:10px;right:10px;bottom:10px;font-size:11px;color:#9aa0a6;text-align:center}
+.bigCta{display:flex;justify-content:center;margin:40px 0 10px}
+@media (max-width:760px){.step{grid-template-columns:1fr}.phone{max-width:280px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 172 163" aria-hidden="true"><polygon class="d" points="50,12 82.9,31 82.9,69 50,88 17.1,69 17.1,31"/><polygon fill="#E8A21C" points="122,12 154.9,31 154.9,69 122,88 89.1,69 89.1,31"/><polygon class="d" points="86,74.4 118.9,93.4 118.9,131.4 86,150.4 53.1,131.4 53.1,93.4"/></svg>Hexa Juegos</a>
+<nav class="nav" aria-label="Principal"><a href="testers.html">Registro</a><a href="honey-cut.html">Honey Cut</a><a href="soporte.html">Soporte</a></nav>
+</div></header>
+
+<section class="gHero"><div class="wrap">
+<h1>Cómo ser tester, paso a paso</h1>
+<p>Sigue los dibujos en orden. Donde veas el círculo rojo y la manito 👆, ahí es donde tienes que tocar.</p>
+<div class="need"><span>📱 Celular Android</span><span>📧 Tu Gmail</span><span>⏱️ 5 minutos</span></div>
+</div></section>
+
+<main class="wrap" style="padding-bottom:60px">
+
+<p class="part">Parte 1 · Regístrate</p>
+<p class="partSub">Hazlo desde el celular donde vas a jugar.</p>
+
+<article class="step"><div><div class="n">1</div>
+<h2>Escribe tu nombre</h2>
+<p>Abre el link que te mandaron. Baja hasta donde dice <b>Tu nombre</b>, toca la cajita y escribe tu nombre.</p></div>
+<div class="phone"><img src="img/guia/f1.webp" alt="Formulario con la cajita del nombre marcada"><i class="ring" style="left:9.72%;top:14.37%;width:80.56%;height:8.65%"></i><i class="hand" style="left:62%;top:20%">👆</i></div></article>
+
+<article class="step"><div><div class="n">2</div>
+<h2>Escribe tu Gmail</h2>
+<p>Toca la cajita de abajo y escribe tu correo que termina en <b>@gmail.com</b>.</p>
+<p class="tip">¿Cuál Gmail? El mismo que sale en <b>Play Store</b>. Para verlo: abre Play Store y toca tu foto, arriba a la derecha.</p></div>
+<div class="phone"><img src="img/guia/f2.webp" alt="Cajita del correo marcada"><i class="ring" style="left:9.72%;top:27.67%;width:80.56%;height:8.65%"></i><i class="hand" style="left:62%;top:33%">👆</i></div></article>
+
+<article class="step"><div><div class="n">3</div>
+<h2>Marca las dos casillas</h2>
+<p>Toca los dos cuadritos para que salga el chulito ✔️.</p></div>
+<div class="phone"><img src="img/guia/f3.webp" alt="Las dos casillas marcadas"><i class="ring" style="left:6%;top:43.99%;width:16%;height:17.9%"></i><i class="hand" style="left:14%;top:54%">👆</i></div></article>
+
+<article class="step"><div><div class="n">4</div>
+<h2>Toca «Quiero ser tester»</h2>
+<p>El botón verde grande. Espera un segundito.</p></div>
+<div class="phone"><img src="img/guia/f4.webp" alt="Botón Quiero ser tester marcado"><i class="ring" style="left:9.72%;top:63.28%;width:80.56%;height:8.65%"></i><i class="hand" style="left:60%;top:68%">👆</i></div></article>
+
+<article class="step"><div><div class="n">5</div>
+<h2>¡Te sale tu pase! Guarda tu código</h2>
+<p>Ese código de 6 letras es tuyo. Toca <b class="btnTxt">Copiar</b> para guardarlo. Lo vas a usar al final.</p>
+<p class="tip">Si quieres, tómale foto a la pantalla para no perderlo.</p></div>
+<div class="phone"><img src="img/guia/f5.webp" alt="Pase de tester con el botón Copiar marcado"><i class="ring" style="left:63.5%;top:17.93%;width:24.63%;height:7.57%"></i><i class="hand" style="left:72%;top:23%">👆</i></div></article>
+
+<p class="part">Parte 2 · Pide permiso a Google</p>
+<p class="partSub">Son dos botones, en este orden. Siempre con el mismo Gmail.</p>
+
+<article class="step"><div><div class="n">6</div>
+<h2>Toca «Unirme al grupo»</h2>
+<p>Está justo debajo de tu pase.</p></div>
+<div class="phone"><img src="img/guia/f6.webp" alt="Botón Unirme al grupo marcado"><i class="ring" style="left:25.56%;top:34.26%;width:66.11%;height:8.27%"></i><i class="hand" style="left:62%;top:39%">👆</i></div></article>
+
+<article class="step"><div><div class="n">7</div>
+<h2>En Google, toca «Unirse al grupo»</h2>
+<p>Se abre una página de Google. Toca el botón azul <b>Unirse al grupo</b>.</p>
+<p class="tip">Si sale otra ventanita preguntando, toca otra vez <b>Unirse al grupo</b>. Después toca la flecha de atrás ◀ para volver al pase.</p></div>
+<div class="phone"><div class="mock"><div class="bar">🔍 groups.google.com</div><div class="body"><div class="ttl">Honey Cut Testers</div><div class="txt">honeycut-testers@googlegroups.com</div><div class="txt">No eres miembro de este grupo.</div><div class="gbtn" style="margin-top:8px">Unirse al grupo</div></div><div class="note">Dibujo de ejemplo: la pantalla real puede verse un poco distinta</div></div><i class="ring" style="left:5%;top:35.4%;width:57.8%;height:9.7%"></i><i class="hand" style="left:30%;top:40.5%">👆</i></div></article>
+
+<article class="step"><div><div class="n">8</div>
+<h2>Toca «Aceptar invitación»</h2>
+<p>De vuelta en tu pase, toca el segundo botón.</p></div>
+<div class="phone"><img src="img/guia/f7.webp" alt="Botón Aceptar invitación marcado"><i class="ring" style="left:25.56%;top:34.26%;width:66.11%;height:8.27%"></i><i class="hand" style="left:62%;top:39%">👆</i></div></article>
+
+<article class="step"><div><div class="n">9</div>
+<h2>Toca «Convertirse en tester»</h2>
+<p>Se abre Google Play. Toca el botón azul. Puede decir <b>Convertirse en tester</b> o <b>Convertirme en verificador</b>: es lo mismo.</p>
+<p class="tip">Si dice que el correo no es el correcto, cambia de cuenta tocando tu foto arriba a la derecha.</p></div>
+<div class="phone"><div class="mock"><div class="bar">🔍 play.google.com <span class="av">L</span></div><div class="body"><div class="appRow"><img src="img/honeycut-icono.webp" alt=""><div><div class="ttl" style="font-size:18px">Honey Cut</div><div class="txt">Hexa Juegos</div></div></div><div class="txt">Conviértete en tester para probar la versión de prueba antes que nadie.</div><div class="gbtn" style="margin-top:8px">Convertirse en tester</div></div><div class="note">Dibujo de ejemplo: la pantalla real puede verse un poco distinta</div></div><i class="ring" style="left:5%;top:33.8%;width:72.7%;height:9.7%"></i><i class="hand" style="left:50%;top:39%">👆</i></div></article>
+
+<p class="part">Parte 3 · Descarga el juego</p>
+
+<article class="step"><div><div class="n">10</div>
+<h2>Toca «Descargar en Google Play»</h2>
+<p>Vuelve a tu pase y toca el botón verde.</p></div>
+<div class="phone"><img src="img/guia/f8.webp" alt="Botón Descargar en Google Play marcado"><i class="ring" style="left:25.56%;top:34.27%;width:66.11%;height:11.94%"></i><i class="hand" style="left:62%;top:41%">👆</i></div></article>
+
+<article class="step"><div><div class="n">11</div>
+<h2>Toca «Instalar»</h2>
+<p>En Play Store toca el botón verde <b>Instalar</b> y espera que termine.</p>
+<p class="tip">El juego puede salir con un nombre raro, como <b>com.hexajuegos.honeycut</b>. Es normal mientras está en prueba.</p></div>
+<div class="phone"><div class="mock"><div class="bar">◀ Play Store <span class="av">L</span></div><div class="body"><div class="appRow"><img src="img/honeycut-icono.webp" alt=""><div><div class="ttl" style="font-size:18px">Honey Cut</div><div class="txt">Hexa Juegos · Prueba</div></div></div><div class="gbtn green" style="margin-top:10px">Instalar</div></div><div class="note">Dibujo de ejemplo: la pantalla real puede verse un poco distinta</div></div><i class="ring" style="left:5%;top:24.9%;width:90.1%;height:9.7%"></i><i class="hand" style="left:62%;top:29.5%">👆</i></div></article>
+
+<article class="step"><div><div class="n">!</div>
+<h2>¿Te sale «No se encontró el elemento»?</h2>
+<p>¡No pasa nada! Google se demora un ratico en darte permiso.</p>
+<p>1. Revisa que hiciste los pasos <b>6 al 9</b> en orden.<br>2. Revisa que Play Store tenga <b>el mismo Gmail</b> (toca tu foto arriba a la derecha).<br>3. <b>Espera 15 a 30 minutos</b> y vuelve a tocar «Descargar en Google Play».</p></div>
+<div class="phone"><div class="mock"><div class="body err"><div class="sat">🛰️</div><div class="txt" style="font-size:16px;color:#202124">No se encontró el elemento.</div><div class="gbtn" style="align-self:center;background:#e8eaf6;color:#3949ab">Reintentar</div></div><div class="note">Dibujo de ejemplo</div></div></div></article>
+
+<p class="part">Parte 4 · Activa tu código y gana 500 monedas</p>
+
+<article class="step"><div><div class="n">12</div>
+<h2>Abre el juego y toca la tuerquita ⚙️</h2>
+<p>Está arriba a la derecha.</p></div>
+<div class="phone"><img src="img/guia/j0.webp" alt="Pantalla del juego con el botón de ajustes marcado"><i class="ring" style="left:82.78%;top:1.89%;width:15.56%;height:7.57%"></i><i class="hand" style="left:80%;top:7%">👆</i></div></article>
+
+<article class="step"><div><div class="n">13</div>
+<h2>Baja hasta el final y toca «Código de tester»</h2>
+<p>Arrastra el dedo hacia arriba para bajar. Está abajo, en letras pequeñas.</p></div>
+<div class="phone"><img src="img/guia/j1.webp" alt="Ajustes con Código de tester marcado"><i class="ring" style="left:32.43%;top:78.45%;width:35.13%;height:5.95%"></i><i class="hand" style="left:52%;top:82%">👆</i></div></article>
+
+<article class="step"><div><div class="n">14</div>
+<h2>Pega tu código y toca «Activar»</h2>
+<p>Toca la cajita, pega el código de tu pase (mantén el dedo y toca <b>Pegar</b>) y toca el botón verde <b class="btnTxt">Activar</b>.</p></div>
+<div class="phone"><img src="img/guia/j2.webp" alt="Ventana de código de tester con Activar marcado"><i class="ring" style="left:60.01%;top:53.11%;width:32.34%;height:9.41%"></i><i class="hand" style="left:72%;top:58%">👆</i></div></article>
+
+<article class="step"><div><div class="n">🎉</div>
+<h2>¡Listo! Ya eres tester</h2>
+<p>Don Aurelio te regala <b>500 monedas</b>.</p>
+<p>Lo único que te pedimos: <b>entra cada día y juega al menos un panal</b>, durante 14 días. Y no desinstales el juego.</p></div>
+<div class="phone"><img src="img/guia/j3.webp" alt="Don Aurelio da la bienvenida con 500 monedas"></div></article>
+
+<div class="bigCta"><a class="btn" href="testers.html#registro" style="background:var(--leaf);color:#fff">Ir al registro</a></div>
+</main>
+
+<footer class="foot"><div class="wrap">
+<p class="legal">© 2026 Hexa Juegos. Google Play es una marca de Google LLC. · <a style="display:inline" href="soporte.html">Soporte</a> · <a style="display:inline" href="privacidad.html">Privacidad</a></p>
+</div></footer>
+</body>
+</html>
