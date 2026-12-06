@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Testers de Honey Cut · Hexa Juegos</title>
-<meta name="description" content="Prueba Honey Cut antes que nadie. Regístrate como tester, juega 14 días y ayúdanos a lanzarlo en Google Play.">
+<meta name="description" content="Edición de Navidad: prueba Honey Cut antes que nadie, juega 14 días y gana la Insignia de tester, un premio exclusivo que no se vende.">
 <meta name="robots" content="noindex">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Hexa Juegos">
-<meta property="og:title" content="Sé tester de Honey Cut"><meta property="og:description" content="Prueba el juego antes que nadie y ayúdanos a lanzarlo en Google Play.">
+<meta property="og:title" content="Sé tester de Honey Cut"><meta property="og:description" content="Juega 14 días, gana la Insignia de tester (no se vende) y vive la Navidad en el apiario.">
 <meta property="og:image" content="https://hexajuegosstudio.github.io/img/og.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F5A623">
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -57,8 +57,8 @@ form.tf{background:var(--paper);border:3px solid var(--deep);box-shadow:0 7px 0 
 .tf .btn[disabled]{opacity:.55}
 .msg{display:none;margin-top:14px;font-weight:700;color:#D9442B}.msg.on{display:block}
 .pass{display:none}.pass.on{display:block}
-.ticket{position:relative;background:linear-gradient(135deg,#FFD36B,#F5A623);color:var(--deep);border:3px solid var(--deep);box-shadow:0 8px 0 var(--deep);border-radius:24px;padding:24px 26px;overflow:hidden}
-.ticket::after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:200px;background:rgba(255,255,255,.18);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.ticket{position:relative;overflow:visible;background:linear-gradient(135deg,#FFD36B,#F5A623);color:var(--deep);border:3px solid var(--deep);box-shadow:0 8px 0 var(--deep);border-radius:24px;padding:24px 26px;overflow:hidden}
+.ticket::after{content:"";position:absolute;right:0;top:0;border-top-right-radius:20px;width:180px;height:200px;background:rgba(255,255,255,.18);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
 .ticket small{font-weight:700;font-size:13px;letter-spacing:.02em;opacity:.8}
 .ticket .nm{font:700 clamp(24px,4vw,32px)/1.1 "Fredoka",sans-serif;margin:2px 0 16px}
 .code{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
@@ -71,6 +71,60 @@ form.tf{background:var(--paper);border:3px solid var(--deep);box-shadow:0 7px 0 
 .steps .btn{min-height:46px;font-size:17px;padding:8px 18px}
 .steps li.done{opacity:.6}.steps li.done::before{content:"✓";background:#7BE495}
 .note{background:#FFF3D1;color:#6B4A12;border-radius:14px;padding:12px 14px;font-weight:600;font-size:15px;margin-top:16px}
+/* ===== Navidad en el apiario ===== */
+.snow{position:fixed;inset:0;pointer-events:none;z-index:30;overflow:hidden}
+.snow i{position:absolute;top:-14px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:#fff;box-shadow:0 0 0 1px rgba(58,36,16,.10),0 0 6px rgba(255,255,255,.8);opacity:var(--o);will-change:transform;animation:fall var(--d) linear var(--dl) infinite}
+@keyframes fall{to{transform:translate3d(var(--dx),calc(100vh + 30px),0)}}
+.lights{position:absolute;left:0;right:0;top:0;height:46px;pointer-events:none;z-index:1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='92' height='30' viewBox='0 0 92 30'%3E%3Cpath d='M0 4 Q23 22 46 4 Q69 22 92 4' fill='none' stroke='%232F5E2E' stroke-width='3'/%3E%3C/svg%3E") repeat-x 0 0}
+.lights b{position:absolute;top:var(--y);left:var(--x);width:11px;height:16px;border-radius:50% 50% 45% 45%;background:var(--c);border:2px solid #3A2410;box-shadow:0 0 10px 2px var(--c);transform:rotate(var(--r))}
+.lights b::before{content:"";position:absolute;top:-6px;left:1px;width:5px;height:5px;background:#5B4A3A;border-radius:2px}
+@media (prefers-reduced-motion:no-preference){.lights b{animation:tw 2.4s ease-in-out var(--dl) infinite}@keyframes tw{50%{opacity:.45}}}
+.cap{position:relative}
+.cap::before{content:"";position:absolute;z-index:2;left:-5px;right:-5px;top:-11px;height:22px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 22' preserveAspectRatio='none'%3E%3Cpath d='M3 15C1 7 10 3 22 4c18-3 34 3 50 0 16-3 32 3 48 0 16-3 34 2 50-1 12-1 26 1 27 6 2 4 0 8-4 9-7-3-14 3-22 0-10 4-18-2-28 2-12 4-22-3-34 0-12 3-20-3-31 1-11 3-20-3-30 0-10 3-19-2-27 1-7 2-15 3-24 1-5-1-8 0-8 0z' fill='%23fff' stroke='%233A2410' stroke-width='2' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") no-repeat 0 0/100% 100%}
+.tag svg{color:#BFE6FF}
+.stats .ex{background:#2A1C0F;color:#FFE7A8;border-color:#2A1C0F;display:flex;align-items:center;gap:10px}
+.stats .ex svg{width:34px;height:auto;flex:none}
+.stats .ex b{color:#FFC93C}
+/* premio exclusivo */
+.prize{position:relative;overflow:hidden;background:radial-gradient(120% 80% at 30% 40%,#6B4416 0,#3A2410 55%,#22150A 100%);color:#FFF3D1;padding:clamp(56px,8vw,104px) 0}
+.prize::before{content:"";position:absolute;inset:0;opacity:.10;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 1L55 16.5V47.5L28 63L1 47.5V16.5Z M28 63V97 M1 47.5L-26 63 M55 47.5L82 63' fill='none' stroke='%23FFC93C' stroke-width='2'/%3E%3C/svg%3E")}
+.pWrap{position:relative;display:grid;grid-template-columns:1.15fr 1fr auto;gap:clamp(24px,4vw,56px);align-items:center}
+.pArt{position:relative;aspect-ratio:1;display:grid;place-items:center}
+.pArt .rays{position:absolute;inset:-14%;border-radius:50%;background:repeating-conic-gradient(rgba(255,201,60,.28) 0 7deg,transparent 7deg 20deg);-webkit-mask:radial-gradient(circle,#000 28%,transparent 70%);mask:radial-gradient(circle,#000 28%,transparent 70%)}
+.pArt .hexbg{position:absolute;width:74%;aspect-ratio:.88;background:linear-gradient(160deg,#FFF6D6,#FFD36B);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);box-shadow:0 0 0 6px #FFC93C}
+.pArt .hexbg::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(255,255,255,.85),transparent 60%)}
+.pArt .badge{position:relative;width:52%;filter:drop-shadow(0 8px 0 rgba(42,28,15,.35))}
+.pArt .badge svg{width:100%;height:auto;display:block}
+.pArt .rib{position:absolute;bottom:4%;left:50%;transform:translateX(-50%) rotate(-3deg);background:#C8361A;color:#fff;border:3px solid #3A2410;box-shadow:0 5px 0 #3A2410;border-radius:12px;padding:6px 18px;font:700 clamp(16px,2vw,20px)/1 "Fredoka",sans-serif;letter-spacing:.08em;white-space:nowrap}
+.pArt .sp{position:absolute;width:18px;height:18px;background:#FFE58A;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.pArt .sp:nth-of-type(1){top:12%;left:16%}.pArt .sp:nth-of-type(2){top:20%;right:12%;width:12px;height:12px}.pArt .sp:nth-of-type(3){bottom:24%;left:8%;width:13px;height:13px}.pArt .sp:nth-of-type(4){bottom:18%;right:16%}
+@media (prefers-reduced-motion:no-preference){.pArt .rays{animation:spin 40s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.pArt .badge{animation:fl 3.4s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-8px)}}.pArt .sp{animation:tw 1.8s ease-in-out infinite}.pArt .sp:nth-of-type(2){animation-delay:-.6s}.pArt .sp:nth-of-type(3){animation-delay:-1.1s}.pArt .sp:nth-of-type(4){animation-delay:-.3s}}
+.pTxt .tag{background:#C8361A;color:#fff}
+.pTxt h2{color:#FFC93C;font-size:clamp(36px,5.4vw,60px);font-weight:700;margin:0 0 .25em}
+.pTxt .big{font-size:clamp(18px,2.2vw,21px);font-weight:600;color:#FFF3D1;margin-bottom:22px}
+.pTxt .big b{color:#fff;background:linear-gradient(transparent 60%,rgba(200,54,26,.75) 60%)}
+.perks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.perks li{display:flex;align-items:center;gap:12px;background:rgba(255,243,209,.08);border:2px solid rgba(255,201,60,.35);border-radius:14px;padding:10px 14px;font-weight:700}
+.perks svg{width:30px;height:30px;flex:none}
+.perks b{font:700 22px/1 "Fredoka",sans-serif;color:#FFC93C;min-width:68px}
+.pPhone{margin:0;width:200px;justify-self:center}
+.pPhone img{width:100%;border-radius:24px;border:4px solid #FFC93C;box-shadow:0 8px 0 #1A1007}
+.pPhone figcaption{text-align:center;font-weight:700;font-size:14px;color:#E9D3A6;margin-top:12px}
+/* evento */
+.xmBand{position:relative;background:linear-gradient(180deg,#1F6B45,#174F34);color:#F3FFF6;padding:clamp(70px,9vw,110px) 0 clamp(56px,8vw,96px);overflow:hidden}
+.xmBand .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,64px);align-items:center}
+.xmBand h2{color:#fff;margin-top:0}
+.xmBand .lead{color:#D7F2E0}
+.xmList{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.xmList li{display:flex;gap:12px;align-items:center;font-weight:700}
+.xmList li i{flex:none;width:36px;height:40px;display:grid;place-items:center;background:#FFD36B;color:#3A2410;font:700 15px "Fredoka",sans-serif;font-style:normal;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.xmPh{display:flex;gap:16px;justify-content:center}
+.xmPh img{width:min(46%,230px);border-radius:22px;border:4px solid #3A2410;box-shadow:0 8px 0 #0E2F1F}
+.xmPh img:last-child{transform:translateY(28px) rotate(3deg)}.xmPh img:first-child{transform:rotate(-3deg)}
+@media (max-width:860px){.pWrap,.xmBand .wrap{grid-template-columns:1fr}.pArt{max-width:340px;width:100%;margin:0 auto}.pTxt{text-align:center}.pTxt .perks{text-align:left}.pPhone{width:190px;margin:0 auto}.xmPh img:last-child{transform:translateY(18px) rotate(3deg)}}
+.stats .cap::before{top:-8px;height:15px;left:-3px;right:-3px}
+.card.cap::before{left:14px;right:14px;top:-10px;height:19px}
+@media (prefers-reduced-motion:reduce){.snow{display:none}}
 @media (max-width:860px){.tHero .wrap,.formWrap{grid-template-columns:1fr}.phones{height:420px;max-width:440px;margin:0 auto;width:100%}.how{grid-template-columns:1fr}}
 @media (max-width:420px){.ph{width:150px}.phones{height:340px}}
 </style>
@@ -81,27 +135,55 @@ form.tf{background:var(--paper);border:3px solid var(--deep);box-shadow:0 7px 0 
 <nav class="nav" aria-label="Principal"><a href="honey-cut.html">Honey Cut</a><a href="index.html#estudio">Estudio</a><a href="soporte.html">Soporte</a><a href="prensa.html">Prensa</a></nav>
 </div></header>
 
-<section class="tHero"><div class="wrap">
+<section class="tHero"><div class="lights" id="lights" aria-hidden="true"></div><div class="wrap">
 <div>
-<span class="tag"><i></i>Acceso anticipado · cupos limitados</span>
+<span class="tag"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2.5L15 4M9 20l3-2.5 3 2.5"/></svg>Edición de Navidad · cupos limitados</span>
 <h1>Prueba Honey Cut antes que nadie</h1>
-<p class="sub">Estamos a un paso de lanzarlo en Google Play. Necesitamos un grupo pequeño de testers que lo jueguen 14 días y nos cuenten qué tal.</p>
+<p class="sub">Estamos a un paso de lanzarlo en Google Play. Juégalo 14 días, cuéntanos qué tal y llévate un premio que <b>nadie más tendrá</b>.</p>
 <div class="appRow"><img src="img/honeycut-icono.webp" alt="" width="64" height="64"><div><b>Honey Cut: Corta Panales</b><span>Hexa Juegos · Android · Gratis</span></div></div>
-<div class="stats"><div><b>14</b>días de prueba</div><div><b>2 min</b>al día</div><div><b>500</b>monedas de regalo</div></div>
+<div class="stats"><div class="cap"><b>14</b>días de prueba</div><div class="cap"><b>500</b>monedas de regalo</div><a class="ex cap" href="#premio" style="text-decoration:none;border:2.5px solid #2A1C0F;border-radius:14px;padding:8px 14px;font-weight:700;font-size:14px;line-height:1.2"><svg viewBox="0 2 40 33.5" aria-hidden="true"><circle cx="20" cy="4.5" r="3" fill="none" stroke="#3A2410" stroke-width="2"/><path d="M20 9l11 6.3v12.6L20 34.2 9 27.9V15.3z" fill="#FFC93C" stroke="#3A2410" stroke-width="2" stroke-linejoin="round"/><path d="M20 13l7.6 4.4v8.8L20 30.6l-7.6-4.4v-8.8z" fill="#2E7D32" stroke="#3A2410" stroke-width="1.4"/><path d="M15.6 21.6l3.2 3.2 5.8-6.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b style="display:block;font:700 20px/1 Fredoka,sans-serif">Insignia</b>exclusiva</span></a></div>
 </div>
 <div class="phones" aria-hidden="true">
-<div class="ph a"><img src="img/juego/2.webp" alt="" loading="lazy"></div>
+<div class="ph a"><img src="img/navidad/evento.webp" alt=""></div>
 <div class="ph b"><img src="img/capturas/1.webp" alt=""></div>
-<div class="ph c"><img src="img/juego/4.webp" alt="" loading="lazy"></div>
+<div class="ph c"><img src="img/navidad/reto.webp" alt=""></div>
 </div>
+</div></section>
+
+<section class="prize" id="premio"><div class="wrap pWrap">
+<div class="pArt" aria-hidden="true"><div class="rays"></div><div class="hexbg"></div><div class="badge"><svg viewBox="0 2 40 33.5" aria-hidden="true"><circle cx="20" cy="4.5" r="3" fill="none" stroke="#3A2410" stroke-width="2"/><path d="M20 9l11 6.3v12.6L20 34.2 9 27.9V15.3z" fill="#FFC93C" stroke="#3A2410" stroke-width="2" stroke-linejoin="round"/><path d="M20 13l7.6 4.4v8.8L20 30.6l-7.6-4.4v-8.8z" fill="#2E7D32" stroke="#3A2410" stroke-width="1.4"/><path d="M15.6 21.6l3.2 3.2 5.8-6.4" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><i class="sp"></i><i class="sp"></i><i class="sp"></i><i class="sp"></i><div class="rib">EXCLUSIVO</div></div>
+<div class="pTxt">
+<span class="tag">Premio solo para testers</span>
+<h2>Insignia de tester</h2>
+<p class="big">La ganas al completar los 14 días. <b>No se vende en la tienda</b>: solo la tendrán los testers.</p>
+<ul class="perks">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#FFC93C" stroke="#3A2410" stroke-width="2"/><path d="M12 6.8l4.5 2.6v5.2L12 17.2l-4.5-2.6V9.4z" fill="none" stroke="#3A2410" stroke-width="1.8" stroke-linejoin="round"/></svg><b>+500</b>monedas al activar tu código</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#FFC93C" stroke="#3A2410" stroke-width="2"/><path d="M12 6.8l4.5 2.6v5.2L12 17.2l-4.5-2.6V9.4z" fill="none" stroke="#3A2410" stroke-width="1.8" stroke-linejoin="round"/></svg><b>+1.000</b>monedas más durante el reto</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="4" rx="1.5" fill="#8A5A2B" stroke="#3A2410" stroke-width="1.8"/><path d="M6 8.5C6 7.7 6.7 7 7.5 7h9c.8 0 1.5.7 1.5 1.5V19a2 2 0 01-2 2H8a2 2 0 01-2-2z" fill="#F08A24" stroke="#3A2410" stroke-width="1.8"/><path d="M9 11v6" stroke="#FFD9A0" stroke-width="2" stroke-linecap="round"/></svg><b>+5</b>frascos de energía de regalo</li>
+</ul>
+</div>
+<figure class="pPhone"><img src="img/navidad/premio.webp" alt="Pantalla del juego: ¡Nuevo! Insignia de tester" loading="lazy" width="540" height="1171"><figcaption>Así la recibes en el juego el día 14</figcaption></figure>
+</div></section>
+
+<section class="xmBand"><div class="lights" aria-hidden="true"></div><div class="wrap">
+<div>
+<h2>Ahora es Navidad en el apiario</h2>
+<p class="lead">Mientras pruebas el juego, vives el evento de Navidad. Termina el 7 de enero.</p>
+<ul class="xmList">
+<li><i>1</i>Ganas galletas en cada panal que completas</li>
+<li><i>2</i>Abres un regalo bajo el árbol cada día</li>
+<li><i>3</i>Desbloqueas premios navideños exclusivos</li>
+</ul>
+</div>
+<div class="xmPh" aria-hidden="true"><img src="img/navidad/evento.webp" alt="" loading="lazy"><img src="img/navidad/reto.webp" alt="" loading="lazy"></div>
 </div></section>
 
 <section class="band"><div class="wrap">
 <h2>Así funciona</h2>
 <div class="how">
-<div class="card"><div class="hx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/><circle cx="12" cy="8" r="4"/></svg></div><h3>Te registras</h3><p>Pones tu nombre y el Gmail de tu celular. Recibes tu pase con un código personal.</p></div>
-<div class="card"><div class="hx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg></div><h3>Lo descargas</h3><p>Sigues 3 pasos sencillos y lo instalas desde Google Play, como cualquier app.</p></div>
-<div class="card"><div class="hx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4M16 2v4M3 9h18M5 5h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z"/></svg></div><h3>Juegas 14 días</h3><p>Entras cada día, reclamas tu regalo diario y juegas al menos un panal.</p></div>
+<div class="card cap"><div class="hx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c1-4 4-6 8-6s7 2 8 6"/><circle cx="12" cy="8" r="4"/></svg></div><h3>Te registras</h3><p>Pones tu nombre y el Gmail de tu celular. Recibes tu pase con un código personal.</p></div>
+<div class="card cap"><div class="hx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg></div><h3>Lo descargas</h3><p>Sigues 3 pasos sencillos y lo instalas desde Google Play, como cualquier app.</p></div>
+<div class="card cap"><div class="hx"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4M16 2v4M3 9h18M5 5h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2z"/></svg></div><h3>Juegas 14 días</h3><p>Entras cada día, reclamas tu regalo diario y juegas al menos un panal.</p></div>
 </div>
 </div></section>
 
@@ -114,11 +196,11 @@ form.tf{background:var(--paper);border:3px solid var(--deep);box-shadow:0 7px 0 
 <li><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#3E9A5F"/><path d="M7 12.5l3.2 3L17 9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>No desinstalar el juego ni salirte de la prueba en 14 días</li>
 <li><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#3E9A5F"/><path d="M7 12.5l3.2 3L17 9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Contarnos con sinceridad lo que te gustó y lo que no</li>
 </ul>
-<div class="note">De regalo: al poner tu código de tester en el juego recibes <b>500 monedas</b>. ¡Gracias por ayudarnos!</div>
+<div class="note">De regalo: <b>500 monedas</b> al poner tu código en el juego y, al día 14, la <b>Insignia de tester</b>, que no se vende. ¡Gracias por ayudarnos!</div>
 </div>
 
 <div>
-<form class="tf" id="tf" novalidate>
+<form class="tf cap" id="tf" novalidate>
 <h3 style="margin-bottom:18px">Regístrate como tester</h3>
 <p style="margin:-8px 0 16px;font-weight:700"><a href="guia-testers.html">📖 ¿Primera vez? Mira la guía con dibujos</a></p>
 <div class="fld" id="fN"><label for="nm">Tu nombre</label><input type="text" id="nm" autocomplete="name" maxlength="60" placeholder="Ej: Laura Gómez"><div class="err">Escribe tu nombre</div></div>
@@ -131,14 +213,14 @@ form.tf{background:var(--paper);border:3px solid var(--deep);box-shadow:0 7px 0 
 </form>
 
 <div class="pass" id="pass" aria-live="polite">
-<div class="ticket"><small>PASE DE TESTER · HONEY CUT</small><div class="nm" id="pNm"></div>
+<div class="ticket cap"><small>PASE DE TESTER · HONEY CUT</small><div class="nm" id="pNm"></div>
 <small>Tu código de tester</small>
 <div class="code"><b id="pCode"></b><button type="button" id="cp">Copiar</button></div></div>
 <ol class="steps">
 <li id="s1"><div><h3>Únete al grupo de testers</h3><p>Abre el enlace con tu Gmail y toca <b>Unirse al grupo</b>. Esto te da acceso.</p><a class="btn" id="lGroup" target="_blank" rel="noopener">Unirme al grupo</a></div></li>
 <li id="s2"><div><h3>Acepta la invitación de prueba</h3><p>Toca <b>Convertirse en tester</b>. Si dice que no está disponible, espera 5 minutos y vuelve a intentar.</p><a class="btn" id="lOpt" href="https://play.google.com/apps/testing/com.hexajuegos.honeycut" target="_blank" rel="noopener">Aceptar invitación</a></div></li>
 <li id="s3"><div><h3>Descarga Honey Cut</h3><p>Instálalo desde Google Play. Puede aparecer con un nombre temporal; es normal.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.hexajuegos.honeycut" target="_blank" rel="noopener" style="background:var(--leaf);color:#fff">Descargar en Google Play</a></div></li>
-<li id="s4"><div><h3>Activa tu código en el juego</h3><p>En el juego toca <b>Ajustes → Código de tester</b>, escribe tu código y recibe tus 500 monedas.</p></div></li>
+<li id="s4"><div><h3>Activa tu código en el juego</h3><p>En el juego toca <b>Ajustes → Código de tester</b>, escribe tu código y recibe tus 500 monedas. Juega 14 días y la Insignia de tester es tuya.</p></div></li>
 </ol>
 <p class="note">¿Te sale «No se encontró el elemento» al descargar? Es normal: Google tarda un ratico. Revisa que Play Store tenga el mismo Gmail y prueba otra vez en 15 a 30 minutos. <a href="guia-testers.html">Ver la guía con dibujos</a>.</p>
 <p class="note">Guarda esta página: si vuelves a entrar desde este celular verás tu pase otra vez.</p>
@@ -146,6 +228,17 @@ form.tf{background:var(--paper);border:3px solid var(--deep);box-shadow:0 7px 0 
 </div>
 </div></section>
 
+<div class="snow" id="snow" aria-hidden="true"></div>
+<script>
+(function(){
+var sn=document.getElementById('snow'),n=innerWidth<700?18:30,h='';
+for(var i=0;i<n;i++){var s=(3+Math.random()*5).toFixed(1);h+='<i style="--x:'+(Math.random()*100).toFixed(1)+'%;--s:'+s+'px;--o:'+(.55+Math.random()*.4).toFixed(2)+';--d:'+(9+Math.random()*9).toFixed(1)+'s;--dl:-'+(Math.random()*18).toFixed(1)+'s;--dx:'+((Math.random()-.5)*80).toFixed(0)+'px"></i>';}
+sn.innerHTML=h;
+var C=['#E8412C','#FFC93C','#3E9A5F','#5BB8F0'];
+function lights(){[].forEach.call(document.querySelectorAll('.lights'),function(el){var w=el.offsetWidth,k=Math.ceil(w/46),o='';for(var j=0;j<k;j++){var x=j*46+23-5.5,t=13;o+='<b style="--x:'+x+'px;--y:'+t+'px;--c:'+C[j%4]+';--r:'+(j%2?-8:8)+'deg;--dl:-'+(j%4*.6).toFixed(1)+'s"></b>';}el.innerHTML=o;});}
+lights();var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(lights,200);});
+})();
+</script>
 <footer class="foot"><div class="wrap">
 <p class="legal">© 2026 Hexa Juegos. Honey Cut y el logo de Hexa Juegos son marcas de Hexa Juegos. Google Play es una marca de Google LLC. · <a style="display:inline" href="soporte.html">Soporte</a> · <a style="display:inline" href="privacidad.html">Privacidad</a></p>
 </div></footer>
