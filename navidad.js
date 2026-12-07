@@ -1,4 +1,4 @@
-/* Navidad en el apiario: se activa sola del 1 de diciembre al 7 de enero.
+/* Navidad en la colmena: se activa sola del 1 de diciembre al 7 de enero.
    Para probarla fuera de fecha: agrega ?navidad=1 a la dirección. Solo usa transform y opacity. */
 (function(){
   var d=new Date(),m=d.getMonth(),day=d.getDate(),q=location.search;
